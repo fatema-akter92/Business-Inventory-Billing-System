@@ -50,49 +50,6 @@
 
 ---
 
-##  Getting Started (Run Locally)
-
-### 1. Prerequisites
-- **Python 3.10+**
-- **PostgreSQL** (running on `localhost:5432`)
-
-### 2. Clone & Create Virtual Environment
-```bash
-# Navigate into the project directory
-cd Business-Inventory-Batch-11-main
-
-# Create a virtual environment
-python -m venv venv
-
-# Activate the virtual environment
-# On Windows (PowerShell):
-.\venv\Scripts\Activate.ps1
-# On macOS/Linux:
-source venv/bin/activate
-```
-
-### 3. Install Dependencies
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Configure PostgreSQL Database
-Create a PostgreSQL database matching `core/settings.py` (or update `DATABASES` in `core/settings.py` with your own credentials):
-- **Database Name**: `Inventory`
-- **User**: `postgres`
-- **Password**: `pgadmin`
-- **Host / Port**: `localhost:5432`
-
-> **Tip (Quick Local Test with SQLite):** If you don't have PostgreSQL installed, you can temporarily change `DATABASES` in `core/settings.py` to:
-> ```python
-> DATABASES = {
->     'default': {
->         'ENGINE': 'django.db.backends.sqlite3',
->         'NAME': BASE_DIR / 'db.sqlite3',
->     }
-> }
-> ```
-
 #### 📡 API Endpoints
 
 ### 🔑 Authentication
