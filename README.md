@@ -93,24 +93,7 @@ Create a PostgreSQL database matching `core/settings.py` (or update `DATABASES` 
 > }
 > ```
 
-### 5. Run Migrations & Create Superuser
-```bash
-python manage.py migrate
-python manage.py createsuperuser
-```
-
-### 6. Start the Development Server
-```bash
-python manage.py runserver
-```
-
-Once running, open your browser:
-- **Django Admin Panel**: [http://127.0.0.1:8000/admin/](http://127.0.0.1:8000/admin/)
-- **Printable Invoice View**: `http://127.0.0.1:8000/api/billing/invoices/<id>/print/?token=<your_access_token>` (add `&auto=0` to disable auto-print dialog)
-
----
-
-## 📡 API Endpoints
+#### 📡 API Endpoints
 
 ### 🔑 Authentication
 | Method | Endpoint | Description |
